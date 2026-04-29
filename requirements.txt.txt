@@ -1,0 +1,7 @@
+llama-cpp-python
+flask
+flask-cors
+langchain
+chromadb
+pypdf
+python-dotenv
